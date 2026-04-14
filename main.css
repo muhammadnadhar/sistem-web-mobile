@@ -1,0 +1,132 @@
+/* idenya ada pada perputana sudud ber nilai 20deg */
+
+main {
+  width: 100vw;
+  height: 100vh;
+
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main .img-1 {
+  max-width: 50vw;
+  border-radius: 8px;
+  border: 5px solid #007b95;
+  /* Membuat potongan miring di sudut kanan bawah */
+  transform: skewX(20deg);
+  transition: 1.5s;
+}
+
+main .img-1 img {
+  width: 100%;
+  height: 100%;
+}
+
+main .line {
+  border: 1px solid;
+  padding: 12px;
+
+  width: 15px;
+  height: 2000px;
+  transform: rotate(-20deg);
+}
+
+main .img-2 {
+  max-width: 50vw;
+  border-radius: 8px;
+  border: 5px solid #1e1f21;
+  transform: skewX(20deg);
+  transition: 1.5s;
+}
+
+main .img-2 img {
+  width: 100%;
+  height: 100%;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+
+  transform: translateX(-50%) translateY(0);
+
+  width: 90vw;
+  max-width: 1200px;
+  padding: 20px 40px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+
+  border-radius: 15px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  box-sizing: border-box;
+}
+
+footer:hover {
+  transform: translateX(-50%) translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  background: rgba(255, 255, 255, 1);
+}
+
+footer .name {
+  font-weight: bold;
+  margin: 0;
+}
+
+footer .id,
+.footer-tag p {
+  margin: 0;
+  color: #555;
+}
+
+/* ukuran mobile  */
+@media screen and (max-width: 600px) {
+  main {
+    display: block;
+    align-items: center;
+  }
+
+  main .img-1 {
+    max-width: 100%;
+    height: 50vh;
+  }
+
+  main .img-1 img {
+    transform: none;
+    width: 100%;
+  }
+
+  main .line {
+    display: none;
+  }
+
+  main .img-2 {
+    max-width: 100%;
+    height: 50vh;
+  }
+
+  main .img-2 img {
+    width: 100%;
+    transform: none;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    padding: 15px;
+    bottom: 10px;
+    width: 95vw;
+  }
+
+  footer:hover {
+    transform: translateX(-50%) translateY(-5px);
+  }
+}
